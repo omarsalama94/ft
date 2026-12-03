@@ -61,7 +61,7 @@ label{display:block;font:700 11px "Instrument Sans",sans-serif;letter-spacing:.0
 .t[onclick]{cursor:pointer}.t[onclick]:active{opacity:.7}</style></head><body><div class="w">
 <div class="bar0"><div class="hrow"><div class="brand"><img src="https://fittribeeg.com/cdn/shop/files/black.svg?v=1734551963" alt=""><div><small>FIT TRIBE</small><h1 id="h1">District 5</h1></div></div><button class="lang" id="lg" onclick="swap()">ع</button></div>
 <div class="upd" id="upd">…</div>
-<div class="nav"><button id="n3" class="on" onclick="go(3)"></button><button id="n0" onclick="go(0)"></button><button id="n1" onclick="go(1)"></button><button id="n2" onclick="go(2)"></button></div></div>
+<div class="nav"><button id="n3" class="on" onclick="go(3)"></button><button id="n0" onclick="go(0)"></button><button id="n1" style="display:none" onclick="go(1)"></button><button id="n2" onclick="go(2)"></button></div></div>
 <div id="v"><div class="empty">…</div></div><div id="sv"></div>
 <div class="foot"><img src="https://fittribeeg.com/cdn/shop/files/black.svg?v=1734551963" alt=""></div></div>
 <div id="cam"><video id="cv" playsinline muted autoplay></video><div class="fr"></div><p id="cp"></p><div class="bt"><button id="cx" onclick="camOff()"></button><button id="ct" style="display:none" onclick="torch()"></button><label id="cl"><span id="cls"></span><input type="file" id="cf" accept="image/*" capture="environment" style="display:none" onchange="shot(this)"></label></div></div>
@@ -99,11 +99,11 @@ else fetch(API,{method:"POST",body:JSON.stringify(q)}).then(function(r){return r
 var D=null,TAB=3,DAY="",Q="",SQ="",SH=null,HI=null;
 function toast(s){var b=$("toast");b.textContent=s;b.classList.add("on");clearTimeout(b._t);b._t=setTimeout(function(){b.classList.remove("on");},3000);}
 function swap(){L=L==="ar"?"en":"ar";try{localStorage.setItem("ft_lang_d5",L);}catch(e){}chrome();render();}
-function chrome(){document.documentElement.lang=L;document.documentElement.dir=L==="ar"?"rtl":"ltr";$("h1").textContent=t("title");$("lg").textContent=L==="ar"?"EN":"ع";for(var i=0;i<4;i++){$("n"+i).textContent=t("n"+i);$("n"+i).className=TAB===i?"on":"";}if(D)$("upd").textContent=t("upd",{t:D.at});}
+function chrome(){document.documentElement.lang=L;document.documentElement.dir=L==="ar"?"rtl":"ltr";$("h1").textContent=t("title");$("lg").textContent=L==="ar"?"EN":"ع";for(var i=0;i<4;i++){$("n"+i).textContent=t("n"+i);$("n"+i).className=TAB===i?"on":"";}if(D){$("upd").textContent=t("upd",{t:D.at});$("n1").style.display=D.drawer?"":"none";}}
 function sc(){var e=document.querySelector(".tiles");e=e&&e.nextElementSibling;if(e)e.scrollIntoView({behavior:"smooth",block:"start"});}
-function go(i){if(i===3&&TAB===3)SC={};TAB=i;chrome();render();window.scrollTo(0,0);}
+function go(i){if(i===1&&!(D&&D.drawer))i=3;if(i===3&&TAB===3)SC={};TAB=i;chrome();render();window.scrollTo(0,0);}
 function quiet(){var a=document.activeElement;return document.hidden||(a&&/INPUT|TEXTAREA/.test(a.tagName))||document.querySelector(".ln.dirty");}
-function load(force){if(!force&&quiet())return;call("data").then(function(d){D=d;chrome();render();}).catch(function(e){$("upd").textContent=e.message;});}
+function load(force){if(!force&&quiet())return;call("data").then(function(d){D=d;if(TAB===1&&!d.drawer)TAB=3;chrome();render();}).catch(function(e){$("upd").textContent=e.message;});}
 var SZ=["XS","S","M","L","XL","OTHER"];
 function render(){$("sv").style.display=TAB===3?"":"none";$("v").style.display=TAB===3?"none":"";if(TAB===3){scDraw();return;}if(!D)return;var x="";
 if(TAB===0){var c=D.count,ls=c.lines,days=[];ls.forEach(function(l){if(days.indexOf(l.day)<0)days.push(l.day);});
