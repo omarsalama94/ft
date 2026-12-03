@@ -37,3 +37,19 @@ self.addEventListener('fetch', function (e) {
     });
   }));
 });
+
+// Phone notifications (3 Dec 2026): sent by the DM bot's Worker (chatbot/worker/src/push.ts). url is a page in this folder, e.g. haidy.html#stories
+self.addEventListener('push', function (e) {
+  var d = {}; try { d = e.data.json(); } catch (x) { }
+  e.waitUntil(self.registration.showNotification(d.title || 'FIT TRIBE', { body: d.body || '', tag: d.tag || undefined, icon: 'icon-haidy.png', data: { url: d.url || '' } }));
+});
+self.addEventListener('notificationclick', function (e) {
+  e.notification.close();
+  var t = new URL((e.notification.data && e.notification.data.url) || 'haidy.html', self.registration.scope);
+  if (t.origin !== self.location.origin) return;
+  e.waitUntil(self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then(function (cs) {
+    var c = cs.filter(function (x) { return new URL(x.url).pathname === t.pathname; })[0];
+    if (!c) return self.clients.openWindow(t.href);
+    c.postMessage({ go: t.hash.slice(1) }); return c.focus();
+  }));
+});
