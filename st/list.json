@@ -57,7 +57,65 @@
 "https://fittribeeg.com/products/ultra-soft-essential-longline-top-black-1"
 ]
 }
+],
+"2026-12-09": [
+{
+"f": "2026-12-09/01.jpg",
+"kind": "New in",
+"poll": false,
+"shop": [
+"https://fittribeeg.com/products/off-duty-cloud-cotton-oversized-crew-neck-white"
 ]
 },
-"updated": "2026-12-08T01:35"
+{
+"f": "2026-12-09/02.jpg",
+"kind": "New in",
+"poll": false,
+"shop": [
+"https://fittribeeg.com/products/off-duty-cloud-cotton-balloon-pants-olive",
+"https://fittribeeg.com/products/off-duty-cloud-cotton-oversized-crew-neck-brown",
+"https://fittribeeg.com/products/off-duty-cloud-cotton-oversized-jacket-white",
+"https://fittribeeg.com/products/off-duty-crisp-air-pants-black"
+]
+},
+{
+"f": "2026-12-09/03.jpg",
+"kind": "Your vote",
+"poll": true,
+"shop": [
+"https://fittribeeg.com/products/off-duty-cloud-cotton-oversized-quarter-zip-black",
+"https://fittribeeg.com/products/off-duty-cloud-cotton-oversized-quarter-zip-brown"
+]
+},
+{
+"f": "2026-12-09/04.jpg",
+"kind": "Winter '27",
+"poll": false,
+"shop": [
+"https://fittribeeg.com/products/off-duty-crisp-air-stripe-pants-off-white"
+]
+},
+{
+"f": "2026-12-09/05.jpg",
+"kind": "Winter '27",
+"poll": false,
+"shop": [
+"https://fittribeeg.com/products/off-duty-crisp-air-stripe-jacket-off-white",
+"https://fittribeeg.com/products/off-duty-crisp-air-stripe-pants-grey",
+"https://fittribeeg.com/products/ultra-soft-essential-crop-top-black",
+"https://fittribeeg.com/products/ultra-soft-essential-zip-up-top-espresso"
+]
+},
+{
+"f": "2026-12-09/06.jpg",
+"kind": "Winter '27",
+"poll": false,
+"shop": [
+"https://fittribeeg.com/products/ultra-soft-essential-body-fit-long-sleeves-top-black",
+"https://fittribeeg.com/products/ultra-soft-essential-longline-jacket-espresso"
+]
+}
+]
+},
+"updated": "2026-12-09T12:35"
 }
