@@ -1,4 +1,4 @@
-// FIT TRIBE apps offline layer (23 Nov 2026). Pages: network first (new builds show at once), the last copy when there is no signal.
+// FIT TRIBE apps offline layer (23 Nov 2026; 10 Dec: pages skip the browser's 10-min cache). Pages: network first (new builds show at once), the last copy when there is no signal.
 // Icons and manifests: cached copy first, refreshed in the background. ver.txt, Apps Script calls and other sites are never touched.
 var C = 'ft-pages-v1';
 self.addEventListener('install', function () { self.skipWaiting(); });
@@ -14,7 +14,7 @@ self.addEventListener('fetch', function (e) {
   if (r.mode === 'navigate' || /\.html$/.test(u.pathname)) {
     e.respondWith(new Promise(function (res) {
       var done = false;
-      var net = fetch(r).then(function (x) {
+      var net = fetch(r.mode === 'navigate' ? new Request(r.url, { cache: 'no-cache', credentials: 'same-origin' }) : r).then(function (x) {
         if (x.ok) { var cl = x.clone(); caches.open(C).then(function (c) { c.put(key, cl); }); }
         if (!done) { done = true; res(x); }
         return x;
