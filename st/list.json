@@ -773,84 +773,86 @@
     ]
    },
    {
-    "f": "2026-12-24/07.jpg",
-    "kind": "AlphaX · READ FIRST, do not post",
+    "f": "2026-12-24/14.jpg",
+    "kind": "AlphaX NEW · READ FIRST, do not post",
     "poll": false,
     "shop": []
    },
    {
-    "f": "2026-12-24/08.jpg",
-    "kind": "AlphaX · FEED POST (not a story)",
+    "f": "2026-12-24/15.jpg",
+    "kind": "AlphaX NEW · FEED POST (not a story)",
     "poll": false,
     "shop": [
-     "Solo or pairs? 👀\n\nAlphaX is on Friday 8 January at the Cairo International Convention Centre. Tell us how you'd race it.\n\n1️⃣ Solo\n2️⃣ Pairs (tag her 👯‍♀️)\n3️⃣ Watching and cheering\n\nRacing already? Say \"I'm in\" below. We're planning something for you."
+     "Racing AlphaX? We want to dress you for it 🏁\n\nWe're picking 20 racers to win a FIT TRIBE race kit for Friday 8 January.\n\nHow to enter:\n1. Follow @fittribe.merch\n2. Comment SOLO or PAIRS\n3. Tag who you're racing with, or a friend who's racing too\n\nYou need to have your AlphaX race spot already. We'll check it before we send your kit.\n\nCloses Friday 1 January, 11:59 pm. Winners announced Saturday 2 January."
     ]
    },
    {
-    "f": "2026-12-24/09.jpg",
-    "kind": "AlphaX · story 1 of 5",
+    "f": "2026-12-24/16.jpg",
+    "kind": "AlphaX NEW · story 1 of 5",
     "poll": false,
-    "shop": []
+    "shop": [],
+    "st": {
+     "t": "poll",
+     "q": "Going to AlphaX?",
+     "o": [
+      "Yes",
+      "Maybe",
+      "Not this time"
+     ]
+    }
    },
    {
-    "f": "2026-12-24/10.jpg",
-    "kind": "AlphaX · story 2 of 5",
+    "f": "2026-12-24/17.jpg",
+    "kind": "AlphaX NEW · story 2 of 5",
     "poll": false,
     "shop": [],
     "st": {
      "t": "poll",
      "q": "Where will you be?",
      "o": [
-      "Racing 🏁",
-      "Watching 👏",
-      "Still thinking 🤔",
-      "Not this time"
+      "Racing",
+      "Watching"
      ]
     }
    },
    {
-    "f": "2026-12-24/11.jpg",
-    "kind": "AlphaX · story 3 of 5",
+    "f": "2026-12-24/18.jpg",
+    "kind": "AlphaX NEW · story 3 of 5",
     "poll": false,
     "shop": [],
     "st": {
      "t": "poll",
-     "q": "How would you race it?",
+     "q": "How are you racing?",
      "o": [
       "Solo",
-      "Pairs 👯‍♀️",
+      "Pairs",
       "Not racing"
      ]
     }
    },
    {
-    "f": "2026-12-24/12.jpg",
-    "kind": "AlphaX · story 4 of 5",
+    "f": "2026-12-24/19.jpg",
+    "kind": "AlphaX NEW · story 4 of 5",
     "poll": false,
     "shop": [],
     "st": {
      "t": "poll",
-     "q": "Are you registered?",
+     "q": "What are you racing in?",
      "o": [
-      "Yes, I'm in",
-      "Not yet",
-      "I need a partner",
-      "Not racing"
+      "Leggings",
+      "Flared pants",
+      "Shorts",
+      "Still deciding"
      ]
     }
    },
    {
-    "f": "2026-12-24/13.jpg",
-    "kind": "AlphaX · story 5 of 5",
+    "f": "2026-12-24/20.jpg",
+    "kind": "AlphaX NEW · story 5 of 5 (share the feed post here)",
     "poll": false,
-    "shop": [],
-    "st": {
-     "t": "question",
-     "q": "Tag your race partner, or type 'need a partner'",
-     "o": []
-    }
+    "shop": []
    }
   ]
  },
- "updated": "2026-12-24T14:30"
+ "updated": "2026-12-24T14:40"
 }
