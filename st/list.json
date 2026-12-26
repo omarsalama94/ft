@@ -797,6 +797,68 @@
 ],
 "2026-12-26": [
 {
+"f": "2026-12-26/11.jpg",
+"kind": "AlphaX \u00b7 Sun 27 Dec \u00b7 story 1 of 5",
+"poll": false,
+"shop": [],
+"st": {
+"t": "poll",
+"q": "Going to AlphaX?",
+"o": [
+"Yes",
+"Maybe",
+"Not this time"
+]
+}
+},
+{
+"f": "2026-12-26/12.jpg",
+"kind": "AlphaX \u00b7 Sun 27 Dec \u00b7 story 2 of 5",
+"poll": false,
+"shop": [],
+"st": {
+"t": "poll",
+"q": "Where will you be?",
+"o": [
+"Racing",
+"Watching"
+]
+}
+},
+{
+"f": "2026-12-26/13.jpg",
+"kind": "AlphaX \u00b7 Sun 27 Dec \u00b7 story 3 of 5",
+"poll": false,
+"shop": [],
+"st": {
+"t": "poll",
+"q": "How are you racing?",
+"o": [
+"Solo",
+"Pairs",
+"Just watching"
+]
+}
+},
+{
+"f": "2026-12-26/14.jpg",
+"kind": "AlphaX \u00b7 Sun 27 Dec \u00b7 story 4 of 5",
+"poll": false,
+"shop": []
+},
+{
+"f": "2026-12-26/15.jpg",
+"kind": "AlphaX \u00b7 Sun 27 Dec \u00b7 story 5 of 5",
+"poll": false,
+"shop": [],
+"st": {
+"t": "countdown",
+"q": "Stay tuned",
+"o": [],
+"d": "Mon 28 Dec, 7:00 pm"
+}
+},
+{
 "f": "2026-12-26/01.jpg",
 "kind": "New in",
 "poll": false,
@@ -854,5 +916,5 @@
 }
 ]
 },
-"updated": "2026-12-26T12:31"
+"updated": "2026-12-26T23:24"
 }
